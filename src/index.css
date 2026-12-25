@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: auto;
+  }
+
+  body {
+    margin: 0;
+    color: #333333;
+    background-color: #f2f4f7;
+    font-family: "Microsoft YaHei", Arial, SimSun, sans-serif;
+    font-size: 14px;
+  }
+}
+
+.font-tieba {
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, Helvetica, sans-serif;
+}
+
+.font-simsun {
+  font-family: SimSun, "NSimSun", "Songti SC", STSong, serif;
+}
+
+/* 原生复古超链接色彩体系（仅供时光机内嵌旧网页使用） */
+.legacy-link {
+  color: #0000ee;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.legacy-link:visited {
+  color: #551a8b;
+}
+
+.legacy-link:active,
+.legacy-link:hover {
+  color: #ff0000;
+}
+
+/* 2000年代 Windows 经典凸起按钮与凹陷输入框 */
+.win2k-input {
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #dfdfdf;
+  border-bottom: 2px solid #dfdfdf;
+  background-color: #ffffff;
+  font-family: SimSun, serif;
+  font-size: 12px;
+  padding: 2px 5px;
+  outline: none;
+}
+
+.win2k-btn {
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  background-color: #d4d0c8;
+  color: #000000;
+  font-family: SimSun, serif;
+  font-size: 12px;
+  padding: 2px 10px;
+  cursor: pointer;
+}
+
+.win2k-btn:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
